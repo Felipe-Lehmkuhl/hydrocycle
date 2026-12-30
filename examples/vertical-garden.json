@@ -1,0 +1,5 @@
+{
+  "light": {"start": "06:00", "duration_min": 720},
+  "fan": {"start": "06:00", "duration_min": 720, "on_min": 20, "period_min": 60},
+  "pump": {"start": "00:00", "duration_min": 1440, "on_min": 10, "period_min": 60}
+}
